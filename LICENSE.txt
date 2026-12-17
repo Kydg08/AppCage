@@ -1,0 +1,43 @@
+﻿AppCage 사용권 계약 (End User License Agreement)
+Copyright (c) 2026 Kydg08. All rights reserved. (모든 권리 보유)
+
+AppCage 의 프로그램, 소스 코드, 설치 파일, 아이콘과 문서(이하 "소프트웨어")의
+모든 권리는 저작권자에게 있어요. 이 소프트웨어는 판매가 아니라 "사용 허락"이에요.
+
+1. 허락하는 것
+   - 공식 배포처(GitHub 의 Kydg08/AppCage Releases)에서 받은 소프트웨어를
+     개인 또는 회사 안에서 무료로 설치하고 실행하는 것
+   - 받은 설치 파일·zip 을 고치지 않은 그대로 다른 사람에게 알려 주는 것
+     (공식 배포처 링크로 안내하는 것을 권해요)
+
+2. 금지하는 것 (저작권자의 서면 허락 없이)
+   - 소스 코드나 그 일부를 복사, 사용, 수정, 다른 프로그램에 넣는 것
+   - 소프트웨어를 역설계(디컴파일, 디스어셈블)해서 코드를 알아내는 것
+     (해당 국가의 법이 명시적으로 허락하는 범위는 예외)
+   - 소프트웨어를 고치거나, 고친 것을 배포하는 것
+   - 소프트웨어를 팔거나, 빌려주거나, 유료 서비스의 일부로 제공하는 것
+   - 저작권 표시와 이 계약서를 지우거나 바꾸는 것
+
+3. 보증하지 않음
+   소프트웨어는 "있는 그대로" 제공돼요. 격리는 위험을 줄일 뿐 100% 안전하지 않아요.
+   저작권자는 소프트웨어 사용으로 생긴 어떤 손해(데이터 손실, 악성 프로그램 피해 등)에도
+   책임지지 않아요. 법이 허락하는 최대 범위까지 그래요.
+
+4. 끝남
+   이 계약을 어기면 사용 허락은 자동으로 끝나요. 그때는 소프트웨어를 지워야 해요.
+
+5. 기타
+   이 계약은 대한민국 법을 따라요. 이 계약에 없는 권리는 모두 저작권자에게 있어요.
+   허락이 필요하면 GitHub(https://github.com/Kydg08)로 연락해 주세요.
+
+----------------------------------------------------------------------
+English summary (the Korean text above prevails):
+Copyright (c) 2026 Kydg08. All rights reserved.
+You may download, install and run the official AppCage binaries free of charge.
+You may NOT copy, use, modify, merge, or redistribute the source code or any
+part of it, reverse engineer the binaries (except where the law expressly
+permits), distribute modified versions, or sell, rent or sublicense the
+software, without prior written permission from the copyright holder.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE USE OF THE SOFTWARE.
